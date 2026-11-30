@@ -1,0 +1,14 @@
+# Deny raw company data, even if copied into the repository.
+*.csv
+!flags.csv
+*.nmea
+*.zip
+**/data/
+**/gps/
+**/ridgeline_data_pack*/
+**/maintenance_log.md
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
